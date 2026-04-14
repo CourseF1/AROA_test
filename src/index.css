@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --aroa-bg: #060608;
+  --aroa-surface: #0c0c10;
+  --aroa-surface-2: #111116;
+  --aroa-border: #1e1e26;
+  --aroa-border-strong: #2a2a34;
+  --aroa-text: #e8e8ed;
+  --aroa-text-bright: #f4f4f8;
+  --aroa-text-muted: #8b8b9a;
+  --aroa-text-dim: #5c5c6b;
+  --aroa-accent: #2dd4bf;
+  --aroa-accent-dim: #14b8a6;
+  --aroa-accent-soft: #5eead4;
+  --aroa-accent-glow: rgba(45, 212, 191, 0.15);
+  --aroa-input-bg: #08080c;
+  --aroa-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+
+  --aroa-font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --aroa-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --aroa-font-display: var(--aroa-font-sans);
+
+  color-scheme: dark;
+  font-family: var(--aroa-font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  color: var(--aroa-text);
+  background-color: var(--aroa-bg);
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(45, 212, 191, 0.08), transparent 50%),
+    linear-gradient(180deg, #080809 0%, var(--aroa-bg) 32%, #050506 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100svh;
+}
